@@ -16,7 +16,8 @@ function NoteCard({ note, refreshNotes }) {
 
     try {
 
-      await axios.delete(`http://localhost:5000/notes/${note.id}`);
+      await axios.delete(`http://https://notesapps-qv2v.onrender.com
+/notes/${note.id}`);
 
       refreshNotes();
 
