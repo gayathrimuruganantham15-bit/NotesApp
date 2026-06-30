@@ -1,0 +1,446 @@
+/* ==========================
+   HERO SECTION
+========================== */
+
+
+.hero {
+
+    margin:40px auto;
+
+    padding:60px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:40px;
+
+    background:rgba(255,255,255,.65);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:30px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+
+
+/* ==========================
+   LEFT CONTENT
+========================== */
+
+
+.hero-text {
+
+    width:55%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+
+
+/* ==========================
+   GREETING TEXT
+========================== */
+
+
+.welcome-text {
+
+    font-size:54px;
+
+    font-weight:800;
+
+    margin-bottom:20px;
+
+
+    background:linear-gradient(
+        90deg,
+        #7C3AED,
+        #EC4899,
+        #F59E0B
+    );
+
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+
+    animation:textGlow 3s infinite alternate;
+
+}
+
+
+
+@keyframes textGlow {
+
+
+    from {
+
+        filter:drop-shadow(
+            0 0 5px rgba(236,72,153,.3)
+        );
+
+    }
+
+
+    to {
+
+        filter:drop-shadow(
+            0 0 18px rgba(124,58,237,.5)
+        );
+
+    }
+
+}
+
+
+
+/* ==========================
+   DESCRIPTION
+========================== */
+
+
+.hero-text p {
+
+    max-width:520px;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#64748b;
+
+    margin-bottom:35px;
+
+}
+
+
+
+/* ==========================
+   CREATE NOTE BUTTON
+========================== */
+
+
+.hero-btn {
+
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+
+    padding:18px 45px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #7C3AED,
+        #EC4899
+    );
+
+
+    color:white;
+
+    text-decoration:none;
+
+
+    border-radius:25px;
+
+
+    font-size:20px;
+
+    font-weight:700;
+
+
+    box-shadow:
+
+    0 15px 30px rgba(124,58,237,.35);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.hero-btn:hover {
+
+
+    transform:
+
+    translateY(-5px)
+
+    scale(1.05);
+
+
+}
+
+
+
+/* ==========================
+   RIGHT IMAGE AREA
+========================== */
+
+
+.hero-image {
+
+
+    width:40%;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    position:relative;
+
+
+}
+
+
+
+.hero-image img {
+
+
+    width:320px;
+
+
+    animation:
+
+    noteFloat 4s ease-in-out infinite;
+
+
+}
+
+
+
+/* ==========================
+   IMAGE FLOAT ANIMATION
+========================== */
+
+
+@keyframes noteFloat {
+
+
+    0%,100% {
+
+        transform:translateY(0);
+
+    }
+
+
+    50% {
+
+        transform:translateY(-20px);
+
+    }
+
+}
+
+
+
+/* ==========================
+   FLOATING BLOBS
+========================== */
+
+
+.blob {
+
+
+    position:absolute;
+
+
+    border-radius:50%;
+
+
+    filter:blur(10px);
+
+
+    animation:float 6s infinite ease-in-out;
+
+
+}
+
+
+
+.blob1 {
+
+
+    width:140px;
+
+    height:140px;
+
+
+    background:#A855F7;
+
+
+    top:0;
+
+    left:20px;
+
+
+    opacity:.25;
+
+
+}
+
+
+
+.blob2 {
+
+
+    width:120px;
+
+    height:120px;
+
+
+    background:#EC4899;
+
+
+    bottom:20px;
+
+    right:20px;
+
+
+    opacity:.25;
+
+
+    animation-delay:2s;
+
+
+}
+
+
+
+.blob3 {
+
+
+    width:80px;
+
+    height:80px;
+
+
+    background:#F59E0B;
+
+
+    top:120px;
+
+    right:100px;
+
+
+    opacity:.3;
+
+
+    animation-delay:4s;
+
+
+}
+
+
+
+
+@keyframes float {
+
+
+    0%,100% {
+
+
+        transform:translateY(0px);
+
+
+    }
+
+
+    50% {
+
+
+        transform:translateY(-18px);
+
+
+    }
+
+
+}
+
+
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+
+@media(max-width:900px){
+
+
+.hero {
+
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:35px;
+
+
+}
+
+
+
+.hero-text,
+
+.hero-image {
+
+
+    width:100%;
+
+
+}
+
+
+
+.welcome-text {
+
+
+    font-size:38px;
+
+
+}
+
+
+
+.hero-image img {
+
+
+    width:230px;
+
+
+}
+
+
+}
