@@ -13,7 +13,7 @@ function AddNote() {
     e.preventDefault();
 
     try {
-      await axios.post("http://https://notesapps-qv2v.onrender.com/notes", {
+      await axios.post("https://notesapps-qv2v.onrender.com/notes", {
         title,
         content,
       });

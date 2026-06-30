@@ -25,7 +25,7 @@ function Home() {
     try {
 
       const res = await axios.get(
-        "http://https://notesapps-qv2v.onrender.com/notes"
+        "https://notesapps-qv2v.onrender.com/notes"
       );
 
       setNotes(res.data);
